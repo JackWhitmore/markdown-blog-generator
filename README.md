@@ -3,4 +3,4 @@ A lightweight static blog generator that converts Markdown articles into respons
 
 ## Live example
 
-A production build runs here: [lamsam789](https://play-lamsam789.co/). Generated pages keep clean URLs and the metadata blocks intact.
+A production build runs here: [lamsam789](https://play-lamsam789.co/?aff=zlzcpZkN&openExternalBrowser=1). Generated pages keep clean URLs and the metadata blocks intact.
